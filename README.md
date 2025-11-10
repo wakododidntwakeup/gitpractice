@@ -4,5 +4,4 @@
 - Коммиты:
   - Create index.html
   - Create style.css
-  - Link CSS to HTML (если добавишь)
 - Работа с удалённым репозиторием: push/pull выполнены.
