@@ -1,0 +1,1 @@
+nsole.log("Initial commit for app.js");
